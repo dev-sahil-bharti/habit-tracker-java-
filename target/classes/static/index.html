@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-container">
+    <header>
+        <h1>Habit Tracker</h1>
+        <p>Track your habits with a simple streak visualizer.</p>
+    </header>
+
+    <section class="habit-section">
+        <div class="habit-form">
+            <h2>Add New Habit</h2>
+            <input type="text" id="habitName" placeholder="Habit name (e.g., Drink Water)">
+            <input type="text" id="habitDescription" placeholder="Description (optional)">
+            <button id="addHabitBtn">Add Habit</button>
+        </div>
+
+        <div class="habit-list">
+            <h2>Your Habits</h2>
+            <ul id="habitList"></ul>
+        </div>
+    </section>
+
+    <section class="visual-section">
+        <div class="streak-info">
+            <h2 id="selectedHabitTitle">Select a habit</h2>
+            <p>Current streak: <span id="currentStreak">0</span> days</p>
+        </div>
+
+        <div class="calendar-controls">
+            <button id="prevMonth">&lt;</button>
+            <span id="monthLabel"></span>
+            <button id="nextMonth">&gt;</button>
+        </div>
+
+        <div id="calendar" class="calendar"></div>
+    </section>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

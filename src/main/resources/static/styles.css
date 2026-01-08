@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+    margin: 0;
+    padding: 0;
+}
+
+.app-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+.habit-section {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.habit-form, .habit-list {
+    flex: 1;
+    min-width: 250px;
+    background: #111827;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(15, 23, 42, 0.7);
+}
+
+.habit-form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border: 1px solid #374151;
+    background: #020617;
+    color: #e5e7eb;
+}
+
+button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.habit-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.habit-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #020617;
+    padding: 8px 10px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    cursor: pointer;
+}
+
+.habit-item span {
+    flex: 1;
+}
+
+.habit-item button {
+    background: #b91c1c;
+    margin-left: 8px;
+}
+
+.habit-item button:hover {
+    background: #991b1b;
+}
+
+.visual-section {
+    background: #111827;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(15, 23, 42, 0.7);
+}
+
+.streak-info {
+    margin-bottom: 10px;
+}
+
+.calendar-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+#monthLabel {
+    font-weight: bold;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+}
+
+.calendar-day {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #020617;
+    color: #9ca3af;
+    font-size: 12px;
+    cursor: pointer;
+    border: 1px solid #1f2937;
+}
+
+.calendar-day.header {
+    background: transparent;
+    border: none;
+    font-weight: bold;
+    cursor: default;
+}
+
+.calendar-day.completed {
+    background: #22c55e;
+    color: #022c22;
+    font-weight: bold;
+}
+
+.calendar-day.today {
+    border: 2px solid #facc15;
+}
